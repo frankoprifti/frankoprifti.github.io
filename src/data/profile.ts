@@ -209,6 +209,16 @@ export const projects: Project[] = [
     tier: "major",
   },
   {
+    title: "Easy Does It: Driving Game",
+    description:
+      "A 2D driving game about driving gently: deliver fragile cargo and fussy VIPs over potholes, bumps, floods, ice and hills with a real clutch and gears. Its own vehicle physics, a WebGL renderer, new jobs shipped daily as signed live updates.",
+    tags: ["TypeScript", "WebGL", "Capacitor"],
+    category: "Mobile",
+    url: "https://play.google.com/store/apps/details?id=io.github.frankoprifti.easydoesit",
+    image: `${PROJECT_IMG_BASE}/easy-does-it.jpg`,
+    tier: "major",
+  },
+  {
     title: "DriveTrack Landing",
     description:
       "Marketing site for DriveTrack with animated feature stories and a web viewer that parses trip exports in the browser, so nothing is uploaded.",
